@@ -1,3 +1,3 @@
 # seedlab-12w
 
-Standalone 
+Standalone BIP39 
