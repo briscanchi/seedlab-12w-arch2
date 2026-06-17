@@ -1,3 +1,3 @@
 # seedlab-12w
 
-Standalone BIP39 12-word mnemonic 
+Standalone BIP39 12-word mnemonic generator 
