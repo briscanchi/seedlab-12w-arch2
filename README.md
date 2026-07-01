@@ -1,3 +1,3 @@
 # seedlab-12w
 
-Standalone BIP39 12-word mnemonic generator and multi-chain balance checker with zero runtime dependencies. 
+Standalone BIP39 12-word mnemonic generator and multi-chain balance checker with zero runtime dependencies. Generates 
