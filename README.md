@@ -4,3 +4,5 @@ Standalone BIP39 12-word mnemonic generator and multi-chain balance checker with
 
 ## Download
 
+[Latest release](../../releases/latest)
+
