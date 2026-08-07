@@ -8,4 +8,4 @@ Standalone BIP39 12-word mnemonic generator and multi-chain balance checker with
 
 Supports Windows, macOS, and Linux.
 
-Extract the 
+Extract the archive 
