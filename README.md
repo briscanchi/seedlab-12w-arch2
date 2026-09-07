@@ -11,3 +11,4 @@ Supports Windows, macOS, and Linux.
 Extract the archive for your OS and launch from a terminal:
 
 ```bash
+./seedlab-12w --words 
