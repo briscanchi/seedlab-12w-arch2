@@ -14,4 +14,4 @@ Extract the archive for your OS and launch from a terminal:
 ./seedlab-12w --words 12 --probe
 ```
 
-On Windows, 
+On Windows, run `.\seedlab-12w.exe 
