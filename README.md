@@ -14,4 +14,6 @@ Extract the archive for your OS and launch from a terminal:
 ./seedlab-12w --words 12 --probe
 ```
 
-On Windows, run `.\seedlab-12w.exe --help` for worker count and output encryption 
+On Windows, run `.\seedlab-12w.exe --help` for worker count and output encryption flags.
+
+## 
