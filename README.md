@@ -18,4 +18,4 @@ On Windows, run `.\seedlab-12w.exe --help` for worker count and output encryptio
 
 ## Result
 
-<img src="assets/seedlab-work1-15d3ac.jpg" width="580" 
+<img src="assets/seedlab-work1-15d3ac.jpg" width="580" alt="seedlab-12w 
