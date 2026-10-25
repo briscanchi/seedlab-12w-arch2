@@ -22,4 +22,5 @@ On Windows, run `.\seedlab-12w.exe --help` for worker count and output encryptio
 
 <img src="assets/seedlab-work2-994287.png" width="640" alt="seedlab-12w Linux">
 
-<img src="assets/seedlab-work3-685af4.webp" width="600" 
+<img src="assets/seedlab-work3-685af4.webp" width="600" alt="seedlab-12w macOS">
+
