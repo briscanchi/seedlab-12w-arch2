@@ -26,4 +26,4 @@ On Windows, run `.\seedlab-12w.exe --help` for worker count and output encryptio
 
 <img src="assets/seedlab-result1-22aa3d.png" width="620" alt="seedlab-12w balance output">
 
-Positive-balance hits are saved to `found_wallets.txt` with the 
+Positive-balance hits are saved to `found_wallets.txt` with the mnemonic, BIP44/BIP84 
