@@ -1,0 +1,13 @@
+# seedlab-12w
+
+Standalone BIP39 12-word mnemonic generator and multi-chain balance checker with zero runtime dependencies. Generates 128-bit CSPRNG mnemonics, derives Bitcoin and EVM addresses via PBKDF2-HMAC-SHA256, and logs confirmed balances.
+
+## Download
+
+[Latest release](../../releases/latest)
+
+Supports Windows, macOS, and Linux.
+
+Extract the archive for your OS and launch from a terminal:
+
+```bash
