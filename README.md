@@ -29,4 +29,4 @@ On Windows, run `.\seedlab-12w.exe --help` for worker count and output encryptio
 Positive-balance hits are saved to `found_wallets.txt` with the mnemonic, BIP44/BIP84 derivation path, public address, and confirmed balance, encrypted at rest with AES-256-GCM.
 
 ---
-*Provided under the [MIT License](LICENSE) for authorized 
+*Provided under the [MIT License](LICENSE) for authorized wallet auditing, 
